@@ -1,0 +1,9 @@
+new imprint detector model => E:\project2\project2_imprint_train
+new ocr model => E:\project2\project2_cnn_transformer
+new color model => E:\project2\project2_color
+new backend => E:\project2\project2_fastapi
+android app => E:\project2\project2_android
+admin page => E:\project2\project2_react
+
+chat endpoint now uses LLM for some interactions
+color model now uses masking for pill region

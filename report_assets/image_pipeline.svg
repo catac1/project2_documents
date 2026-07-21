@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760">
+  <defs>
+    <marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#315b8a"/></marker>
+    <style>.t{font:700 42px 'Malgun Gothic',sans-serif;fill:#17324d}.h{font:600 25px 'Malgun Gothic',sans-serif;fill:#17324d}.p{font:20px 'Malgun Gothic',sans-serif;fill:#40566b}.b{stroke:#315b8a;stroke-width:3;rx:22}.l{stroke:#315b8a;stroke-width:4;fill:none;marker-end:url(#a)}</style>
+  </defs>
+  <rect width="1600" height="760" fill="#f8fafc"/>
+  <text x="800" y="65" text-anchor="middle" class="t">이미지 기반 알약 식별 파이프라인</text>
+  <rect x="45" y="245" width="200" height="145" fill="#e8f3ff" class="b"/><text x="145" y="300" text-anchor="middle" class="h">입력 이미지</text><text x="145" y="345" text-anchor="middle" class="p">회전 보정·RGB</text>
+  <rect x="315" y="245" width="210" height="145" fill="#eef8f1" class="b"/><text x="420" y="300" text-anchor="middle" class="h">알약 탐지</text><text x="420" y="345" text-anchor="middle" class="p">crop YOLO</text>
+  <rect x="595" y="245" width="220" height="145" fill="#fff4e8" class="b"/><text x="705" y="300" text-anchor="middle" class="h">각인 영역 탐지</text><text x="705" y="345" text-anchor="middle" class="p">YOLO11s</text>
+  <rect x="885" y="110" width="250" height="145" fill="#f2efff" class="b"/><text x="1010" y="165" text-anchor="middle" class="h">각인 인식</text><text x="1010" y="210" text-anchor="middle" class="p">CNN-Transformer</text>
+  <rect x="885" y="300" width="250" height="145" fill="#f2efff" class="b"/><text x="1010" y="355" text-anchor="middle" class="h">모양 분류</text><text x="1010" y="400" text-anchor="middle" class="p">분류+unknown 판정</text>
+  <rect x="885" y="490" width="250" height="145" fill="#f2efff" class="b"/><text x="1010" y="545" text-anchor="middle" class="h">색상 분류</text><text x="1010" y="590" text-anchor="middle" class="p">학습 마스크+ResNet-18</text>
+  <rect x="1225" y="245" width="320" height="190" fill="#e9f6fa" class="b"/><text x="1385" y="305" text-anchor="middle" class="h">후보 검색·점수화</text><text x="1385" y="350" text-anchor="middle" class="p">각인 0.70 · 색상 0.20</text><text x="1385" y="388" text-anchor="middle" class="p">모양 0.10 · Top 후보 반환</text>
+  <path d="M245 318 H315" class="l"/><path d="M525 318 H595" class="l"/><path d="M815 315 C850 315 850 180 885 180" class="l"/><path d="M815 318 H885" class="l"/><path d="M815 320 C850 320 850 562 885 562" class="l"/><path d="M1135 180 C1185 180 1185 320 1225 320" class="l"/><path d="M1135 372 H1225" class="l"/><path d="M1135 562 C1185 562 1185 405 1225 405" class="l"/>
+  <text x="800" y="700" text-anchor="middle" class="p">각 단계의 결과가 없더라도 비치명적 메시지와 폴백을 사용하여 가능한 분석 결과를 반환한다.</text>
+</svg>

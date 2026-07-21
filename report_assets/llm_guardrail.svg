@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#315b8a"/></marker><style>.t{font:700 42px 'Malgun Gothic',sans-serif;fill:#17324d}.h{font:600 24px 'Malgun Gothic',sans-serif;fill:#17324d}.p{font:20px 'Malgun Gothic',sans-serif;fill:#40566b}.b{stroke:#315b8a;stroke-width:3;rx:22}.l{stroke:#315b8a;stroke-width:4;fill:none;marker-end:url(#a)}</style></defs>
+  <rect width="1600" height="700" fill="#f8fafc"/><text x="800" y="65" text-anchor="middle" class="t">LLM 보조 재정렬과 가드레일</text>
+  <rect x="40" y="225" width="235" height="160" fill="#e8f3ff" class="b"/><text x="158" y="280" text-anchor="middle" class="h">규칙 기반 후보</text><text x="158" y="325" text-anchor="middle" class="p">기존 필터 결과 보존</text>
+  <rect x="335" y="225" width="235" height="160" fill="#eef8f1" class="b"/><text x="452" y="280" text-anchor="middle" class="h">복용 목적 확인</text><text x="452" y="325" text-anchor="middle" class="p">예: 두통·속쓰림</text>
+  <rect x="630" y="225" width="235" height="160" fill="#fff4e8" class="b"/><text x="748" y="280" text-anchor="middle" class="h">Qwen3-8B</text><text x="748" y="325" text-anchor="middle" class="p">관련 약품목적 선택</text>
+  <rect x="925" y="225" width="250" height="160" fill="#f2efff" class="b"/><text x="1050" y="280" text-anchor="middle" class="h">허용 목록 검증</text><text x="1050" y="325" text-anchor="middle" class="p">실제 분류명만 허용</text>
+  <rect x="1235" y="225" width="325" height="160" fill="#e9f6fa" class="b"/><text x="1398" y="275" text-anchor="middle" class="h">순서만 변경</text><text x="1398" y="318" text-anchor="middle" class="p">추가·삭제 금지</text><text x="1398" y="352" text-anchor="middle" class="p">실패 시 원래 순서 유지</text>
+  <path d="M275 305 H335" class="l"/><path d="M570 305 H630" class="l"/><path d="M865 305 H925" class="l"/><path d="M1175 305 H1235" class="l"/>
+  <path d="M748 385 C748 520 1398 520 1398 385" stroke="#c35a3d" stroke-width="4" fill="none" marker-end="url(#a)"/>
+  <text x="1070" y="555" text-anchor="middle" class="p">호출 실패·비정상 응답·관련 분류 없음 → 결정론적 폴백</text>
+</svg>

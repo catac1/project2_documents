@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#315b8a"/></marker>
+    <style>
+      .title{font:700 42px 'Malgun Gothic',sans-serif;fill:#17324d}.sub{font:600 27px 'Malgun Gothic',sans-serif;fill:#17324d}.txt{font:23px 'Malgun Gothic',sans-serif;fill:#243746}.small{font:20px 'Malgun Gothic',sans-serif;fill:#40566b}.box{stroke:#315b8a;stroke-width:3;rx:24}.line{stroke:#315b8a;stroke-width:4;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#f7fafc"/>
+  <text x="800" y="70" text-anchor="middle" class="title">2차 프로젝트 전체 시스템 아키텍처</text>
+  <rect x="70" y="155" width="300" height="220" fill="#e8f3ff" class="box"/>
+  <text x="220" y="205" text-anchor="middle" class="sub">사용자 채널</text>
+  <text x="220" y="260" text-anchor="middle" class="txt">Android 앱</text>
+  <text x="220" y="305" text-anchor="middle" class="small">카메라 · 갤러리 · 음성 · 텍스트</text>
+  <text x="220" y="345" text-anchor="middle" class="small">로그인 · 후보 확인 · 피드백</text>
+  <rect x="515" y="120" width="560" height="305" fill="#eef8f1" class="box"/>
+  <text x="795" y="170" text-anchor="middle" class="sub">FastAPI 통합 백엔드</text>
+  <rect x="555" y="205" width="220" height="150" fill="#ffffff" class="box"/>
+  <text x="665" y="255" text-anchor="middle" class="txt">챗봇 API</text>
+  <text x="665" y="295" text-anchor="middle" class="small">파싱 · 되묻기</text>
+  <text x="665" y="330" text-anchor="middle" class="small">후보 검색 · 피드백</text>
+  <rect x="815" y="205" width="220" height="150" fill="#ffffff" class="box"/>
+  <text x="925" y="255" text-anchor="middle" class="txt">이미지 API</text>
+  <text x="925" y="295" text-anchor="middle" class="small">Argos 추론</text>
+  <text x="925" y="330" text-anchor="middle" class="small">후보 점수화</text>
+  <rect x="1170" y="120" width="360" height="305" fill="#fff4e8" class="box"/>
+  <text x="1350" y="170" text-anchor="middle" class="sub">AI 추론 자원</text>
+  <text x="1350" y="225" text-anchor="middle" class="txt">YOLO 각인 탐지</text>
+  <text x="1350" y="270" text-anchor="middle" class="txt">CNN-Transformer OCR</text>
+  <text x="1350" y="315" text-anchor="middle" class="txt">모양·마스킹 색상 모델</text>
+  <text x="1350" y="365" text-anchor="middle" class="small">Qwen3-8B 후보 재정렬</text>
+  <rect x="515" y="560" width="470" height="210" fill="#f2efff" class="box"/>
+  <text x="750" y="615" text-anchor="middle" class="sub">MySQL 데이터 계층</text>
+  <text x="750" y="665" text-anchor="middle" class="txt">의약품 · 사용자 · 관리자 · 세션</text>
+  <text x="750" y="710" text-anchor="middle" class="small">검색 이력 · 사용량 · 저장 프로시저</text>
+  <rect x="1110" y="560" width="420" height="210" fill="#e9f6fa" class="box"/>
+  <text x="1320" y="615" text-anchor="middle" class="sub">React 관리자 콘솔</text>
+  <text x="1320" y="665" text-anchor="middle" class="txt">상태·응답 시간·사용자 세션</text>
+  <text x="1320" y="710" text-anchor="middle" class="small">검색 이력 · 계정 활성/비활성</text>
+  <path d="M370 265 H515" class="line"/>
+  <path d="M1075 270 H1170" class="line"/>
+  <path d="M795 425 V560" class="line"/>
+  <path d="M1110 665 H985" class="line"/>
+  <text x="435" y="245" text-anchor="middle" class="small">HTTPS/JSON</text>
+  <text x="1120" y="245" text-anchor="middle" class="small">추론</text>
+  <text x="835" y="500" class="small">SQL/Pool</text>
+</svg>
